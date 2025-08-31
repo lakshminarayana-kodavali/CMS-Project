@@ -9,6 +9,7 @@ import LaptopList from './components/LaptopList';
 import AdminDashboard from './components/AdminDashboard';
 import LaptopCRUD from './components/LaptopCRUD';
 import EditLaptop from './components/EditLaptop';
+import EmailSender from './components/EmailSender';
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
         <Route path="/user_dashboard" element={<UserDashboard />}>
             <Route path="upload_content" element={<LaptopForm />} />
             <Route path="view_content" element={<LaptopList />} />
+            <Route path="send_mail" element={<EmailSender />} />
         </Route>
 
         <Route path="/admin_dashboard" element={<AdminDashboard />}>

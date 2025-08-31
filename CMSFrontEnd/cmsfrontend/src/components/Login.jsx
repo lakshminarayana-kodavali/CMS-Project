@@ -13,7 +13,7 @@ function Login() {
     try {
       
       const response = await axios.post(`http://localhost:9095/api/login`, credentials);
-      if (response.status === 200 && credentials.username==="admin@cms.in") 
+      if (response.status === 200 && credentials.username==="admin") 
       {
           alert('Admin Login successful!');
           navigate('/admin_dashboard');
